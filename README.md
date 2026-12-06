@@ -54,6 +54,14 @@ Selections can be combined to analyze specific periods or business groups.
 - **DAX** – measures and calculations
 - **Data visualization** – KPI cards, line chart, donut chart, bar chart, column chart, waterfall chart, and map
 
+
+Project Files
+Resource	Description	Link
+Dataset	Sample Superstore Excel dataset	= <a href="https://github.com/Aniket-R651/Sales-Performance-Dashboard/blob/main/Sample%20-%20Superstore%20(2).xlsx">
+Power BI Report	Interactive Power BI report file	= https://github.com/Aniket-R651/Sales-Performance-Dashboard/blob/main/Sales%20performance%20Dashboard.pbix
+Dashboard Preview	Screenshot of the Power BI dashboard = <img width="1307" height="732" alt="image" src="https://github.com/user-attachments/assets/b1aa3de0-ee35-4afe-a412-418e20dc15cc" />
+
+
 ## How to Use
 
 1. Download or clone this repository.
@@ -62,13 +70,7 @@ Selections can be combined to analyze specific periods or business groups.
 4. Select **Refresh** to load the latest data.
 5. Use the slicers to filter and explore the dashboard.
 
-## Repository Contents
 
-```text
-Sales-Performance-Dashboard/
-├── README.md
-└── Sales performance Dashboard.pbix
-```
 
 If you add the source dataset or screenshots to the repository, include them in clearly named folders such as `data/` and `images/`.
 
