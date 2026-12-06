@@ -55,11 +55,17 @@ Selections can be combined to analyze specific periods or business groups.
 - **Data visualization** – KPI cards, line chart, donut chart, bar chart, column chart, waterfall chart, and map
 
 
-Project Files
-Resource	Description	Link
-Dataset	Sample Superstore Excel dataset	= <a href="https://github.com/Aniket-R651/Sales-Performance-Dashboard/blob/main/Sample%20-%20Superstore%20(2).xlsx">
-Power BI Report	Interactive Power BI report file	= https://github.com/Aniket-R651/Sales-Performance-Dashboard/blob/main/Sales%20performance%20Dashboard.pbix
-Dashboard Preview	Screenshot of the Power BI dashboard = <img width="1307" height="732" alt="image" src="https://github.com/user-attachments/assets/b1aa3de0-ee35-4afe-a412-418e20dc15cc" />
+## Project Files
+
+| Resource | Description | Link |
+|---|---|---|
+| Dataset | Sample Superstore Excel dataset | [View Dataset](https://github.com/Aniket-R651/Sales-Performance-Dashboard/blob/main/Sample%20-%20Superstore%20%282%29.xlsx) |
+| Dashboard Preview | Screenshot of the Power BI dashboard | [View Dashboard Image](https://github.com/Aniket-R651/Sales-Performance-Dashboard/blob/main/Sales%20performance%20Dashboard.png) |
+| Power BI Report | Interactive Power BI report file | [Download PBIX](https://github.com/Aniket-R651/Sales-Performance-Dashboard/blob/main/Sales%20performance%20Dashboard.pbix) |
+
+## Dashboard Preview
+
+![Sales Performance Dashboard](Sales%20performance%20Dashboard.png)
 
 
 ## How to Use
